@@ -1,0 +1,629 @@
+/* ========================
+   Container & Background
+   ======================== */
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #020617 0%, #0f172a 50%, #020617 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.bgOverlay {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bgBlob1 {
+  position: absolute;
+  top: 80px;
+  left: 40px;
+  width: 288px;
+  height: 288px;
+  background: rgba(6, 182, 212, 0.1);
+  border-radius: 50%;
+  filter: blur(60px);
+  animation: pulse 4s ease-in-out infinite;
+}
+
+.bgBlob2 {
+  position: absolute;
+  bottom: 80px;
+  right: 40px;
+  width: 384px;
+  height: 384px;
+  background: rgba(168, 85, 247, 0.1);
+  border-radius: 50%;
+  filter: blur(60px);
+  animation: pulse 4s ease-in-out infinite 1s;
+}
+
+.bgBlob3 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 256px;
+  height: 256px;
+  background: rgba(59, 130, 246, 0.1);
+  border-radius: 50%;
+  filter: blur(60px);
+  animation: pulse 4s ease-in-out infinite 2s;
+}
+
+/* ========================
+   Animations
+   ======================== */
+@keyframes pulse {
+  0%, 100% { 
+    opacity: 0.3; 
+    transform: scale(1); 
+  }
+  50% { 
+    opacity: 0.5; 
+    transform: scale(1.05); 
+  }
+}
+
+@keyframes float {
+  0%, 100% { 
+    transform: translateY(0px); 
+  }
+  50% { 
+    transform: translateY(-10px); 
+  }
+}
+
+@keyframes rotate {
+  from { 
+    transform: rotate(0deg); 
+  }
+  to { 
+    transform: rotate(360deg); 
+  }
+}
+
+/* ========================
+   Hero Section
+   ======================== */
+.hero {
+  position: relative;
+  padding-top: 80px;
+  padding-bottom: 128px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.heroContent {
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  margin-bottom: 32px;
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.1) 0%, rgba(59, 130, 246, 0.1) 100%);
+  border: 1px solid rgba(6, 182, 212, 0.2);
+  border-radius: 9999px;
+}
+
+.badgeIcon {
+  width: 16px;
+  height: 16px;
+  color: #22d3ee;
+}
+
+.badgeText {
+  font-size: 14px;
+  color: #67e8f9;
+  font-weight: 500;
+}
+
+.mainTitle {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 24px;
+  background: linear-gradient(135deg, #22d3ee 0%, #3b82f6 50%, #a855f7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: #cbd5e1;
+  margin-bottom: 32px;
+  max-width: 768px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* ========================
+   Buttons
+   ======================== */
+.buttonGroup {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.primaryButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 32px;
+  background: linear-gradient(135deg, #06b6d4 0%, #2563eb 100%);
+  border-radius: 12px;
+  font-weight: 600;
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 40px rgba(6, 182, 212, 0.25);
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.primaryButton:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 60px rgba(6, 182, 212, 0.4);
+}
+
+.primaryButton:hover .zapIcon {
+  transform: rotate(12deg);
+}
+
+.secondaryButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 32px;
+  background: rgba(30, 41, 59, 0.5);
+  backdrop-filter: blur(10px);
+  border: 1px solid #334155;
+  border-radius: 12px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.secondaryButton:hover {
+  background: rgba(30, 41, 59, 0.8);
+  border-color: #475569;
+}
+
+.buttonIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.zapIcon {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.3s ease;
+}
+
+/* ========================
+   Tech Stack
+   ======================== */
+.techStack {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 64px;
+}
+
+.techPill {
+  padding: 8px 16px;
+  border: 1px solid;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: white;
+  backdrop-filter: blur(10px);
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.techPill:hover {
+  transform: scale(1.05);
+}
+
+.techBlue {
+  border-color: #3b82f6;
+  background-color: rgba(59, 130, 246, 0.2);
+}
+
+.techGreen {
+  border-color: #22c55e;
+  background-color: rgba(34, 197, 94, 0.2);
+}
+
+.techPurple {
+  border-color: #a855f7;
+  background-color: rgba(168, 85, 247, 0.2);
+}
+
+.techOrange {
+  border-color: #f97316;
+  background-color: rgba(249, 115, 22, 0.2);
+}
+
+.techYellow {
+  border-color: #eab308;
+  background-color: rgba(234, 179, 8, 0.2);
+}
+
+.techPink {
+  border-color: #ec4899;
+  background-color: rgba(236, 72, 153, 0.2);
+}
+
+/* ========================
+   Features Section
+   ======================== */
+.featuresSection {
+  position: relative;
+  padding: 80px 16px;
+}
+
+.sectionContent {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: white;
+}
+
+.sectionSubtitle {
+  font-size: 1.25rem;
+  color: #94a3b8;
+  max-width: 672px;
+  margin: 0 auto;
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
+}
+
+.featureCard {
+  position: relative;
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.5) 0%, rgba(15, 23, 42, 0.5) 100%);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(51, 65, 85, 0.5);
+  border-radius: 16px;
+  padding: 32px;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.featureCard:hover {
+  transform: scale(1.05);
+  border-color: #475569;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.featureGlow {
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.featureCard:hover .featureGlow {
+  opacity: 0.1;
+}
+
+.featureIcon {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 24px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.featureCard:hover .featureIcon {
+  transform: scale(1.1);
+}
+
+.iconSvg {
+  width: 32px;
+  height: 32px;
+  color: white;
+}
+
+.gradientCyan {
+  background: linear-gradient(135deg, #06b6d4 0%, #2563eb 100%);
+}
+
+.gradientPurple {
+  background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);
+}
+
+.gradientOrange {
+  background: linear-gradient(135deg, #f97316 0%, #dc2626 100%);
+}
+
+.featureTitle {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.featureCard:hover .featureTitle {
+  background: linear-gradient(135deg, #22d3ee 0%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.featureDesc {
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+.cornerAccent {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 80px;
+  height: 80px;
+  border-bottom-left-radius: 100%;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.featureCard:hover .cornerAccent {
+  opacity: 0.2;
+}
+
+/* ========================
+   Learning Section
+   ======================== */
+.learningSection {
+  position: relative;
+  padding: 80px 16px;
+}
+
+.learningCard {
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.3) 0%, rgba(15, 23, 42, 0.3) 100%);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(51, 65, 85, 0.5);
+  border-radius: 24px;
+  padding: 48px;
+}
+
+.learningGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 48px;
+  align-items: center;
+}
+
+.learningContent {
+  width: 100%;
+}
+
+.learningTitle {
+  font-size: 2.25rem;
+  font-weight: bold;
+  margin-bottom: 24px;
+  background: linear-gradient(135deg, #22d3ee 0%, #a855f7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.learningList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.learningItem {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+}
+
+.learningNumber {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #06b6d4 0%, #2563eb 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  transition: transform 0.2s ease;
+}
+
+.learningItem:hover .learningNumber {
+  transform: scale(1.1);
+}
+
+.learningText {
+  color: #e2e8f0;
+  font-size: 1.125rem;
+  transition: color 0.2s ease;
+}
+
+.learningItem:hover .learningText {
+  color: #22d3ee;
+}
+
+.learningVisual {
+  position: relative;
+  width: 100%;
+}
+
+.visualBox {
+  aspect-ratio: 1;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.2) 0%, rgba(168, 85, 247, 0.2) 100%);
+  border: 1px solid rgba(71, 85, 105, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+}
+
+.cpuIcon {
+  width: 128px;
+  height: 128px;
+  color: #22d3ee;
+  animation: pulse 3s ease-in-out infinite;
+}
+
+.visualBlob1 {
+  position: absolute;
+  top: -16px;
+  right: -16px;
+  width: 96px;
+  height: 96px;
+  background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);
+  border-radius: 16px;
+  opacity: 0.5;
+  filter: blur(40px);
+}
+
+.visualBlob2 {
+  position: absolute;
+  bottom: -16px;
+  left: -16px;
+  width: 96px;
+  height: 96px;
+  background: linear-gradient(135deg, #06b6d4 0%, #2563eb 100%);
+  border-radius: 16px;
+  opacity: 0.5;
+  filter: blur(40px);
+}
+
+/* ========================
+   CTA Section
+   ======================== */
+.ctaSection {
+  position: relative;
+  padding: 80px 16px;
+}
+
+.ctaContent {
+  max-width: 896px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.ctaTitle {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 24px;
+  color: white;
+}
+
+.ctaSubtitle {
+  font-size: 1.25rem;
+  color: #cbd5e1;
+  margin-bottom: 32px;
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 40px;
+  background: linear-gradient(135deg, #06b6d4 0%, #2563eb 50%, #a855f7 100%);
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 1.125rem;
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 20px 50px rgba(6, 182, 212, 0.25);
+  transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+  transform: scale(1.05);
+  box-shadow: 0 25px 60px rgba(6, 182, 212, 0.4);
+}
+
+.rocketIcon {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.3s ease;
+}
+
+.ctaButton:hover .rocketIcon {
+  transform: translateY(-4px);
+}
+
+.sparkleIcon {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.5s ease;
+}
+
+.ctaButton:hover .sparkleIcon {
+  transform: rotate(180deg);
+}
+
+/* ========================
+   Responsive Design
+   ======================== */
+@media (max-width: 768px) {
+  .mainTitle {
+    font-size: 2.5rem;
+  }
+  
+  .subtitle {
+    font-size: 1rem;
+  }
+  
+  .sectionTitle {
+    font-size: 2rem;
+  }
+  
+  .featuresGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .learningGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .ctaTitle {
+    font-size: 2rem;
+  }
+}
